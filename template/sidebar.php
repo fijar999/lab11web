@@ -2,6 +2,7 @@
     <h3>Menu</h3>
 
     <a href="<?= e(url("artikel/index")) ?>">Daftar Artikel</a>
+    <a href="<?= e(url("artikel/api-demo")) ?>">Demo API (Fetch)</a>
     <a href="<?= e(url("kategori/index")) ?>">Daftar Kategori</a>
 
     <?php if (Auth::check()): ?>

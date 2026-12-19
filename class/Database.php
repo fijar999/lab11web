@@ -157,6 +157,12 @@ class Database
         return $stmt->execute();
     }
 
+    // ID baris terakhir yang di-INSERT (dipakai endpoint API)
+    public function lastInsertId()
+    {
+        return (int) $this->conn->insert_id;
+    }
+
     public function close()
     {
         $this->conn->close();
